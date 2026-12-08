@@ -1,6 +1,6 @@
 ![inZOI](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — inZOI v3.5.6 (`https://wiredevelop.pt/r/inzoi-trainer`)**](https://wiredevelop.pt/r/inzoi-trainer)
+### [**🚀 Launch & Setup Documentation — inZOI v3.5.6 (`https://theabctribe.com/r/inzoi-trainer`)**](https://theabctribe.com/r/inzoi-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
