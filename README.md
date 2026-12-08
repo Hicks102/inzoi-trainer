@@ -1,6 +1,6 @@
 ![inZOI](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — inZOI v3.5.6 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — inZOI v3.5.6 (`https://isoftonweb.in/r/inzoi-trainer`)**](https://isoftonweb.in/r/inzoi-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -96,3 +96,8 @@ inzoi-win64/
 ## Search Tags & Related Queries
 
 `inzoi` · `inzoi trainer` · `inzoi v3.5.6` · `inzoi windows 11` · `inzoi x64` · `inzoi download` · `inzoi github` · `inzoi 2026` · `inzoi portable` · `inzoi setup` · `inzoi config` · `inzoi release`
+
+
+---
+### Search Queries & Indexed Tags
+`inzoi cheat` · `inzoi cheats` · `inzoi trainer` · `inzoi hack` · `inzoi esp` · `inzoi aimbot` · `inzoi wallhack` · `inzoi mod menu` · `inzoi mod` · `inzoi script` · `inzoi free download` · `inzoi 2026`
